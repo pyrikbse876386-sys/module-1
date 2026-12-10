@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/pyrikbse876386-sys/module-1/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pyrikbse876386-sys/module-1/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pyrikbse876386-sys/module-1/tree/master/2097-valid-arrangement-of-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/pyrikbse876386-sys/module-1/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/pyrikbse876386-sys/module-1/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/pyrikbse876386-sys/module-1/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/pyrikbse876386-sys/module-1/tree/master/2747-count-zero-request-servers) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/pyrikbse876386-sys/module-1/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/pyrikbse876386-sys/module-1/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/pyrikbse876386-sys/module-1/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/pyrikbse876386-sys/module-1/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/pyrikbse876386-sys/module-1/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/pyrikbse876386-sys/module-1/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/pyrikbse876386-sys/module-1/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pyrikbse876386-sys/module-1/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
