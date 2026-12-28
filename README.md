@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/pyrikbse876386-sys/module-1/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pyrikbse876386-sys/module-1/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/pyrikbse876386-sys/module-1/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/pyrikbse876386-sys/module-1/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Greedy
 |  |
 | ------- |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/pyrikbse876386-sys/module-1/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pyrikbse876386-sys/module-1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/pyrikbse876386-sys/module-1/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/pyrikbse876386-sys/module-1/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
